@@ -11,7 +11,18 @@ This table lists how the robot can cross each defense. The possibility of it goi
 |Rock Wall|Yes|Yes|No|
 |Rough Terrain|Yes|Yes|No|
 
-# Teleoperated Controls #
+### Selecting Autonomous #
+1. Type in Defense name and position?
+1. Vision Algorithm that can see defense and make decision?
 
-|Joystick|Button OR Axis|Function|
-|:------:|:----:|:------:|
+# Teleoperated Controls #
+### Left Joystick #
+
+|Button OR Axis|Function|
+|:------------:|:------:|
+|Y-Axis|Left Wheels on Drivetrain|
+
+
+### Right Joystick #
+
+### Auxiliary Joystick #
