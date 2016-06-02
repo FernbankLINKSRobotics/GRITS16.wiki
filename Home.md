@@ -25,4 +25,11 @@ This table lists how the robot can cross each defense. The possibility of it goi
 
 ### Right Joystick #
 
+|Button OR Axis|Function|
+|:------------:|:------:|
+|Y-Axis|Right Wheels on Drivetrain|
+
 ### Auxiliary Joystick #
+
+|Button OR Axis|Function|
+|:------------:|:------:|
