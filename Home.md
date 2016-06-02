@@ -14,6 +14,7 @@ This table lists how the robot can cross each defense. The possibility of it goi
 ### Selecting Autonomous #
 1. Type in Defense name and position?
 1. Vision Algorithm that can see defense and make decision?
+1. Buttons on Driver Station?
 
 # Teleoperated Controls #
 ### Left Joystick #
