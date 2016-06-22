@@ -22,6 +22,7 @@ This table lists how the robot can cross each defense. The possibility of it goi
 |Button OR Axis|Function|
 |:------------:|:------:|
 |Y-Axis|Left Wheels on Drivetrain|
+|Trigger|Gear Shift for Drivetrain|
 
 
 ### Right Joystick #
