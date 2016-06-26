@@ -12,9 +12,8 @@ This table lists how the robot can cross each defense. The possibility of it goi
 |Rough Terrain|Yes|Yes|No|
 
 ### Selecting Autonomous #
-1. Type in Defense name and position?
-1. Vision Algorithm that can see defense and make decision?
-1. Buttons on Driver Station?
+We will be using the SendableChooser class to display a chooser in the Java SmartDashboard. When the robot first boots up, it should display the chooser in the dashboard. When the match starts, it will take whichever values were selected and load up the corresponding autonomous.
+    
 
 # Teleoperated Controls #
 ### Left Joystick #
